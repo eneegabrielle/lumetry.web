@@ -371,6 +371,9 @@
   .wa-float{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;display:inline-flex;align-items:center;gap:9px;min-height:54px;padding:13px 20px;border-radius:999px;background:#22c98a;color:#04150d;font-weight:900;font-size:15px;text-decoration:none;box-shadow:0 14px 36px rgba(0,0,0,.5)}
   .wa-float:hover{transform:translateY(-2px)}
   .wa-float svg{width:23px;height:23px;fill:currentColor;flex:none}
+  .ig-float{position:fixed;right:18px;bottom:calc(82px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;display:inline-flex;align-items:center;gap:9px;min-height:54px;padding:13px 20px;border-radius:999px;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);color:#fff;font-weight:900;font-size:15px;text-decoration:none;box-shadow:0 14px 36px rgba(0,0,0,.5);transition:.2s ease}
+  .ig-float:hover{transform:translateY(-2px);filter:saturate(1.12)}
+  .ig-float svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
   @media (max-width:920px){
     .trust-grid{grid-template-columns:repeat(2,1fr)}
     .trust-item:nth-child(3){border-left:0}
@@ -391,7 +394,9 @@
     .deliver th:nth-child(2),.deliver td:nth-child(2){display:none}
     .trust-grid{grid-template-columns:1fr}
     .trust-item+.trust-item{border-left:0;border-top:1px solid var(--line)}
-    .wa-float{right:14px;padding:13px 17px}
+    .wa-float,.ig-float{right:14px}
+    .wa-float{padding:13px 17px}
+    .ig-float{padding:13px 17px}
   }
 
   @media (max-width:1020px){
@@ -1807,6 +1812,10 @@
 <a class="wa-float" href="https://wa.me/5561982128305?text=Ol%C3%A1%2C%20Lumetry%20Web!%20Quero%20pedir%20um%20or%C3%A7amento%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" aria-label="Chamar a Lumetry Web no WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg>
   WhatsApp
+</a>
+<a class="ig-float" href="https://instagram.com/lumetry.web" target="_blank" rel="noopener" aria-label="Abrir o Instagram da Lumetry Web">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
+  Instagram
 </a>
 
 
